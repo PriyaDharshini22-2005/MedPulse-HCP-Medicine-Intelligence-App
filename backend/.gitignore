@@ -1,6 +1,19 @@
+
+# Frontend
 frontend/node_modules/
 frontend/dist/
+
+# Python
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Database
 medpulse.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
